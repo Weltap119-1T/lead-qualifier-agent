@@ -1,0 +1,23 @@
+{
+  "name": "lead-qualifier-agent",
+  "version": "1.0.0",
+  "description": "Multi-agent AI pipeline that scores, enriches and routes inbound leads via webhook — TypeScript, Claude API, Supabase, Telegram",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "ts-node src/server.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.20.0",
+    "@supabase/supabase-js": "^2.39.0",
+    "dotenv": "^16.4.1",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.11.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
